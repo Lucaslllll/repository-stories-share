@@ -1,0 +1,28 @@
+.white-color-bg{
+    background-color: black !important;
+    color: white !important; 
+    
+
+}
+
+.space-cray{
+    padding-top: 25px;
+    padding-bottom: 50px;
+
+}
+
+.centro{
+    margin: 0 auto;
+    text-align: center;
+
+}
+
+.img{
+	background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.5)), url(../img/thumb-gta-generica.png);
+	background-attachment: fixed;
+	height: 600px;
+    
+	
+}
+
+
